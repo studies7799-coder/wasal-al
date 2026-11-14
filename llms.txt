@@ -1,0 +1,22 @@
+# SH Meridian
+
+> Marine and industrial supplier based in Dammam, Saudi Arabia. IMPA-standard ship supplies, industrial equipment and cabin stores for vessels, yards and plants across the Kingdom. Official Jotun distributor.
+
+The site is a single page in English and Arabic. Each section below is an anchor on that page.
+
+## Sections
+
+- [About us](https://shmeridian.com/#about): who SH Meridian is and the standards it follows
+- [Products](https://shmeridian.com/#products): marine equipment, maintenance and repair, industrial equipment, cabin stores
+- [Clients](https://shmeridian.com/#clients): supplier registrations with Aramco, Red Sea Global, NEOM, IMI and Retal
+- [Contact](https://shmeridian.com/#contact): email, phone, office address and inquiry form
+
+## Arabic
+
+- [Arabic version](https://shmeridian.com/?lang=ar)
+
+## Contact
+
+- Email: sales@shmeridian.com
+- Phone: +966 534 028 768, +966 534 035 319
+- Office: Al Zuhkruf, Al Jawharah, Dammam 32422, Eastern Province, Saudi Arabia
